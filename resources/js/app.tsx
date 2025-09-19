@@ -1,4 +1,11 @@
-import '../css/app.css';
+import '../css/app.scss';
+
+
+// Bootstrap assets
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js"; // includes Popper
+
+// End 
 
 import { createInertiaApp } from '@inertiajs/react';
 import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
